@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="88" viewBox="0 0 300 88" role="img">
+  <style>
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAV0ABAAAAAAClgAAAUZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AbBEICog0hxQLIAABNgIkAzwEIAWEPgcgDAcbgAhRlFHOPci+OLDBmNTQcN5lENlELvk8vdaDTiSc6+N/HhPC++D/ac333Deb5P+ZIoIDYtnKTcubskKQVUgaiDThDtlZcxJD7QS6cBF4473ALxWlq1P3Qiuw/uoJZnctTC3jMIG2B4XvfwB22DXL+z/Hkv812Gk1eNAZH2aEVQMdwT2/XhVF0XgDHNhGMgAeME5B3SbuaSbIB89AQAkAQIiAEALTwIjgqWHwDgMGGXBQSwSQpgEr5A7kys8fHbKYBs2ARo1YGQX1P5h2oFGLloaSoJavi0ooImcxdHpk47SFDFhi4wAMl3ZrCszoAzAoJhIWB4c1AFymjp359/9beL+eWtQBZftePgRrZE+AOqoQoggDKqgAGihfNjdeLAPmL5ksK41opFs1DmEqAwAEOMAUaQvYecD6OE3J6iowo3NkjcrnVzIOoJxWFRh1IDCkGErezi/GEEHkfoK77pgD9tpju22JyCUEakq30hxqXVwG0BiALgNVACrsdBsmW9IUEbcfQoCh5jUbqvkKtZt95VKVSrUtVWJ68uBBvRDfD4WHyj/oNOb9A+UfPgyF+6N9/oFP7hHf7zj63X3ie/dGJ/OpEJS/Y1lq+C1FmJevvLJqTOGh5JNbxLfF6URI34cSkKtv1g737k0Ur5KSwXkFkhKj+TQEvI2WX3RJGusbaxafHBcLJzQqhcjsJ+hSVExTK0yVtMD03fzNEc2mjLGymUAYtWTDz51ko8f6Gsbv2FPxxEZ1d8O8J6Oc9J0CzeOnIlPXqVZjDkn1PzC+HwIT3zUpf9En5yG+sDC5qPylULhAXJdWp43SeM4mF08vU8jUEt7iMrwaHNZ3WxI6Edvmp8NAYRU4XFxELBIiPOYSDT4LjWi7zSm9mOcMM8CfOnvIYTCG7MRpHus+nwFn5a5adQGz+1MkvstBtfzr4VFx1YhVxjSdXGIsLP8FC3UwwGL7ZMcRtjfAgp2kFyFtHCuplLD/h4++v7JomZFPQUQllUAVHKoCz9Y20U0/tOq1W+jWSOOQ/xf6aw1sQi/MR2bVZaH2ZrFZpSDItK/oI1OEQrmEuLmNcgr1LsI6OcmXqaSUNGPkC6QKhELeEhDonUOn0cq3Z1CwZbNsT2en1KpTYoGUf8tPJlGlVSvrbKdcn1/9wDDH4fg/BshMO6iuQcRpcBns0aR3zNUHpUqhAFEhPnCJ5d0TF96PBa7LZNct2zGy+RPKK8RetfKQruNGuZCDywfihpRQmDKcH9x5cGJ6nQ6VJsMOg9IE6eszb6sUD8x0bWjUznBdoUIcD6/mveqVyqZNSXaGlpib3UPbQdsDFm7MOjSMjo2hw0NWUN6IGiBLqdJtUQyMVuKbu+L7CLBO0arRrQh/S49vtc59Anh65+hO6fZPbn3+JUib2zj3BshiAAj+W0Ybt4L7P7KAMqJUaRuHywYtQCBADA5eAhyQAR6A77QE8B4BpdlKEcfJcu/mMCCQ4FBUDJznZ0sVNXylGqW4QXX0cJga0UKUmqEaAyVLM+NcghJU0kQMaUstTQn8Zy5DPTBCRgopTaeIlEQJsYugxMQV6UUUyeWRKGkFRhlpGUtQETElSaQ8m4i8Amrtq0YxLWNiYOCGUVPAaDuwXCJ6cqLLO3v9X9iqkJG1U/4dxU8FeopuFD6CyABPXmeRl7EqIoSug0qK4jLyuzSzzJOKsgqEaGhiqNXKkqBloe8+i3bBvLT3jcypIBItnY0JIMpPK129aCMAAA==') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB8AAAANyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAVBEICoN8gyoLGAABNgIkAywEIAWEJgcgDAcbPgbIngNuywznpRNOFoL8FNHazz1cy3/Ew/dr5Z/7enZqtjtApKJSUUCoSCHanUggG1bMY0RIMXwgl/r9/8/97neDqDZ5w2xDzPb3xWdviEXPeGhkzk+IlURq0P9l/oWXHe5YgZZqWh5FHEYRHNDzsIHT8fZF3wUfZpzdp/Goe6xvAUV+7hEMKLCBJxiINehuYiCvnq+zBVoBQqgJAbAxglyvS3STpozPg1UFSjBCjcDS61+8gcc5cCMWLRgrBjslwYri2LBZyID1BKDic260Kon2+kpalhrQRNpLy4CZ6fRYjo5ekGjmGYZ/w4wJAE7rR8t+/f+M7FfU9wPdqf9IQ9Iv+jEJoSahEz0G0e9encA6rN3BZ3RthU6MMiFFO4BAgqimBkjLQPodJGToxCDQidE4oJWapKKfYWFJWgn9DAlLwqXymwdlLlMZBQAIUdIWFKALUMNhXEI3oBMAIaSSKAmBGNSqsI29Ywcnv/feMNTfK67OkdenuOyQWoa8WqjLo9DybBemIhVZUcmzPK3ae7Emh7ypsKgYVl/ignG3mWpdCHDqoDCP1qnQ2lSYGkMU8tQiC6u4r9jenO2//d6qqzfHvgItDcI2uIZp3Wa7udYtcN/gUIxp2+JOmChCGupBuwjF0ehR5j/Ptm13l8DE8+PBP4OPnePG//RZbZ40d5x7UcmD3+OjvEe//BU6ZU6Q+WtH3uwkTS4xl8wSSSyjS7QM49s+uLOh6PlJgcTc5aUJ77V8nU4eV3jqZdCNDHXNyd04uni80NRKEsNNC8eL0X0MdfXKfElJvhJ+DGkIE6ryDuVMO8wCaXjmt6/okEZWGj+e/rRtR/1XM2Rf4cWTMw/g/OeP/v4bpSitZd+FqgSCLxpMy0bwt29DxwsXaZlVCQwjE+pxoA4Y0xnwXKBwRM0tVcHTZBJes1cmKs1oeKtkQi8/TFLTYDIjnTIVQ2wzTXoYpKsGKVUErXRhqmoaTFut5L9RO3YsIMri5YzAeBlJgiVRSXEJ2KgojKXgJeWoJohyRA1YooyIRVEKVZIopxitEY1CrQwUc6zYMbfjOoxidZxow43vX84RSfYpb4kWo5FhqNh8C4g2ccNXpilEKVECrFgfDZYgUvC3qpaAYRJVOwIhLglL0IQ1EoiyCNsq8UathoFnXBkaCJn3otw14wEA') format('woff2');
+}
+    svg { font-family: 'JetBrains Mono', monospace; shape-rendering: geometricPrecision; }
+
+    .lwrap {
+      animation: lIn 10s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation-delay: 0.16s;
+    }
+    @keyframes lIn {
+      0%, 2%   { opacity: 0; transform: translateY(6px); }
+      12%, 86% { opacity: 1; transform: translateY(0); }
+      94%, 100%{ opacity: 0; transform: translateY(6px); }
+    }
+    .ls {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lSq 10s ease-out infinite;
+    }
+    @keyframes lSq {
+      0%, 3%   { opacity: 0; transform: scale(0.3); }
+      12%, 86% { opacity: 1; transform: scale(1); }
+      94%, 100%{ opacity: 0; transform: scale(0.3); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <g class="lwrap">
+    <rect x="18" y="19" width="50" height="50" rx="11" fill="#1D1011" stroke="#2E1A1C" stroke-width="1.2"/>
+    <g transform="translate(31.00, 32.00) scale(1.0000)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#FBF3EC"/></g>
+    <text x="82" y="42" font-size="15.5" font-weight="700" fill="#FBF3EC">GitHub</text>
+    <text x="82" y="62" font-size="12" font-weight="400" fill="#A98F8B">@SyafiqSiregar</text>
+  </g>
+  <g><rect class="ls" style="animation-delay:0.16s" x="256" y="33" width="9" height="9" rx="2" fill="#9A1218"/><rect class="ls" style="animation-delay:0.24s" x="268" y="33" width="9" height="9" rx="2" fill="#FF5A5E"/><rect class="ls" style="animation-delay:0.32s" x="256" y="45" width="9" height="9" rx="2" fill="#5A0D12"/><rect class="ls" style="animation-delay:0.40s" x="268" y="45" width="9" height="9" rx="2" fill="#E1141A"/></g>
+</svg>

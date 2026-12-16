@@ -1,0 +1,135 @@
+{
+  "username": "SyafiqSiregar",
+  "headerName": "SYAFIQ",
+  "role": "Full-stack developer & UI/UX designer — web apps & POS",
+  "location": "Bandung, Indonesia",
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "crop": {
+      "top": 0.03,
+      "left": 0.14,
+      "width": 0.68,
+      "height": 0.68
+    }
+  },
+  "about": [
+    {
+      "message": "shipping POS, loyalty & e-commerce web apps for UMKM & RetinaCCTV",
+      "date": "today"
+    },
+    {
+      "message": "exploring AI personal branding, TypeScript & modern frontend craft",
+      "date": "this week"
+    },
+    {
+      "message": "interned at Motion Laboratory, Telkom University",
+      "date": "2026"
+    },
+    {
+      "message": "built RetinaCCTV Pro cloud inventory & serial-number POS system",
+      "date": "2026"
+    },
+    {
+      "message": "joined CV. Retina Perisai Nusantara as web dev & creative",
+      "date": "2024"
+    },
+    {
+      "message": "init: Informatics student & freelance developer, Bandung",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Go", "icon": "go" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Sembako",
+      "url": "https://github.com/SyafiqSiregar/Sembako",
+      "description": "Modern UMKM grocery store & POS web application built for fast daily operations.",
+      "language": "TypeScript",
+      "tags": ["POS", "UMKM", "Web App"]
+    },
+    {
+      "name": "RetinaCCTV-Pro-System",
+      "url": "https://github.com/SyafiqSiregar/RetinaCCTV-Pro-System",
+      "description": "Cloud-serverless inventory and cashier system for zero-error serial number tracking.",
+      "language": "HTML",
+      "tags": ["Inventory", "Cloud POS", "RetinaCCTV"]
+    },
+    {
+      "name": "E-commerce-Retina-BETA",
+      "url": "https://github.com/SyafiqSiregar/E-commerce-Retina-BETA",
+      "description": "E-commerce storefront and security catalog for RetinaCCTV products.",
+      "language": "Vue",
+      "tags": ["E-Commerce", "Vue", "Vercel"]
+    },
+    {
+      "name": "Tubes-Impal-POS",
+      "url": "https://github.com/SyafiqSiregar/Tubes-Impal-POS",
+      "description": "Full-stack point-of-sale platform crafted for software engineering coursework.",
+      "language": "Python",
+      "tags": ["Python", "POS", "Full-Stack"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@ssyafiqsiregar",
+      "url": "https://www.instagram.com/ssyafiqsiregar/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@SyafiqSiregar",
+      "url": "https://github.com/SyafiqSiregar",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Syafiq Siregar",
+      "url": "https://www.linkedin.com/in/syafiq-yusuf-ikhsan-william-siregar-7938ab330",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "syafiq.siregar",
+      "url": "mailto:syafiq.siregar@telkomuniversity.ac.id",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "surface": "#F4E8E1",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "surface": "#1D1011",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#E1141A",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
