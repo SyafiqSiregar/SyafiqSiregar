@@ -69,7 +69,7 @@
       <rect class="blk" style="animation-delay:0.48s" x="77" y="164" width="16" height="16" rx="3" fill="#E1141A"/><rect class="blk" style="animation-delay:0.51s" x="97" y="164" width="16" height="16" rx="3" fill="#E1141A"/>
       <rect class="blk" style="animation-delay:0.56s" x="77" y="144" width="16" height="16" rx="3" fill="#FF5A5E"/><rect class="blk" style="animation-delay:0.59s" x="97" y="144" width="16" height="16" rx="3" fill="#FF5A5E"/>
       <rect class="blk" style="animation-delay:0.64s" x="77" y="124" width="16" height="16" rx="3" fill="#FF5A5E"/><rect class="blk" style="animation-delay:0.67s" x="97" y="124" width="16" height="16" rx="3" fill="#FF5A5E"/>
-      <text class="num" style="animation-delay:0.84s" x="95" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">92</text>
+      <text class="num" style="animation-delay:0.84s" x="95" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">90</text>
       <text x="95" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#A98F8B">Commits</text>
     </g>
     <g>
